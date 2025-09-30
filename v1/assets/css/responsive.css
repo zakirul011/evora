@@ -1,0 +1,266 @@
+
+
+/*========== XXL-DESKTOP : BETWEEN 1400px TO 1800PX. ==========*/
+@media (min-width: 1401px) and (max-width: 1800px) {
+   /* GLOBAL */
+   .container {
+      max-width: 1300px;
+   }
+   h1 {font-size: 110px;}
+   h2 {font-size: 42px;}
+   h3 {font-size: 22px;}
+   h4 {font-size: 17px;}
+   h5 {font-size: 15px;}
+   h6 {font-size: 14px;}
+   body {
+      font-size: 14px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER */
+   .header-area {
+      padding: 1.2em 0;
+   }
+   .footer-logo img,
+   .logo img {
+      width: 8em;
+   }
+   /* HEADER// */
+   
+   /* HERO */
+   .hero-slide {
+      padding-top: 135px;
+      padding-bottom: 135px;
+   }
+   /* HERO// */
+}
+
+/*========== XL-DESKTOP : BETWEEN 1200px TO 1400PX. ==========*/
+@media (min-width: 1200px) and (max-width: 1400px) {
+   /* GLOBAL */
+   .container {
+      max-width: 1160px;
+   }
+   h1 {font-size: 100px;}
+   h2 {font-size: 42px;}
+   h3 {font-size: 22px;}
+   h4 {font-size: 18px;}
+   h5 {font-size: 15px;}
+   h6 {font-size: 14px;}
+   body {
+      font-size: 14px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER */
+   .header-area {
+      padding: 1.5em 0;
+   }
+   .footer-logo img,
+   .logo img {
+      width: 7em;
+   }
+   /* HEADER// */
+
+   /* HERO */
+   .hero-slide {
+      padding-top: 112px;
+      padding-bottom: 112px;
+   }
+   /* HERO// */
+}
+
+/*========== LG + MD : BETWEEN 768PX TO 1199PX. ==========*/
+@media (min-width: 768px) and (max-width: 1199px) {
+   /* GLOBAL */
+   h1 {font-size: 100px;}
+   h2 {font-size: 42px;}
+   h3 {font-size: 22px;}
+   h4 {font-size: 16px;}
+   h5 {font-size: 15px;}
+   h6 {font-size: 14px;}
+   body {
+      font-size: 14px;
+   }
+   /* GLOBAL// */
+
+   /* HEADER */
+   .logo img {
+      width: 6em;
+   }
+   .header-area.sticky .logo img {
+      width: 4em;
+   }
+   .header-right a {
+      font-size: 1em;
+   }
+   .mainmenu li {
+      padding-right: 2em;
+   }
+   .header-area {
+      padding: 1.8em 0;
+   }
+   .slick-dots button {
+      border-width: 1px;
+   }
+   /* HEADER// */
+
+   /* HERO */
+   .hero-slider-controller {
+      font-size: .85em;
+   }
+   .hero-nav {
+      font-size: 1.2em;
+   }
+   .hero-slide .section-content {
+      padding-right: 17%;
+   }
+   /* HERO// */
+
+   /* MAP */
+   .map {
+      height: 36em;
+   }
+   /* MAP// */
+
+   /* FOOTER// */
+   .footer-logo img {
+      width: 7em;
+   }
+   /* FOOTER// */
+}
+
+
+/*========== LG-DESKTOP : BETWEEN 992PX TO 1199px. ==========*/
+@media (min-width: 992px) and (max-width: 1199px) {
+   /* GLOBAL */
+   .container {
+      max-width: 920px;
+   }
+   h4 {
+      font-size: 16px;
+   }
+   /* GLOBAL// */
+}
+
+/*========== MD-TABLET : BETWEEN 768PX TO 991PX ==========*/
+@media (min-width: 768px) and (max-width: 991px) {
+   /* GLOBAL */
+   .container {
+      max-width: 750px;
+   }
+   h1 {font-size:85px;}
+   /* GLOBAL// */
+}
+
+/*========== SMALL MOBILE : SMALLER THEN 767PX ==========*/
+@media (max-width: 767px) {
+   /* GLOBAL */
+   h1 {font-size: 50px;}
+   h2 {font-size: 30px;}
+   h3 {font-size: 18px;}
+   h4 {font-size: 17px;}
+   h5 {font-size: 16px;}
+   h6 {font-size: 14px;}
+   body {
+      font-size: 14px;
+   }
+
+   .backtop {
+      font-size: 2em;
+   }
+   .modal::after {
+      height: 1em;
+      width: 1em;
+   }
+   /* GLOBAL// */
+
+   /* HEADER AREA */
+   .header-area .container {
+      max-width: none;
+   }
+   .logo img {
+      width: 4em;
+   }
+   .header-area.sticky .logo img {
+      width: 3em;
+   }
+   .header-area {
+      padding: .7em 0;
+   }
+   .header-area.sticky {
+      padding: .5em 0;
+   }
+   .header-right a {
+      font-size: 1em;
+   }
+   .social-link li a {
+      font-size: 1.3em;
+   }
+   .header-area::after {
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1em), calc(100% - 1em) 100%, 0 100%);
+   }
+   .header-right {
+      padding-right: 4em;
+   }
+   /* HEADER AREA// */
+
+   /* HERO AREA */
+   .hero-nav {
+      font-size: .8em;
+   }
+   .sq-icon {
+      font-size: 1em;
+   }
+   .boxed-text {
+      padding: .3em 1.2em;
+      min-width: 14.5em;
+      height: 3em;
+   }
+   .hero-slider-controller {
+      height: 3em;
+   }
+   /* HERO AREA// */
+
+   /* FEATURE AREA */
+   .feature-slider {
+      position: relative;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 100%;
+      margin-bottom: 50px;
+   }
+   .slick-track, .slick-list, .feature-slider {
+      height: 30em;
+   }
+   .slick-dots button {
+      height: 10px;
+      width: 10px;
+      border-width: 1px;
+   }
+   .feature-content {
+      padding-left: 0;
+   }
+   /* FEATURE AREA// */
+
+   /* MAP AREA */
+   .map {
+      height: 30em;
+   }
+   /* MAP AREA// */
+
+   /* FOOTER AREA */
+   .footer-logo img {
+      width: 6em;
+   }
+   /* FOOTER AREA// */
+}
+
+/*========== LARGE MOBILE : BETWEEN 480PX TO 767PX ==========*/
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+   .container {
+      max-width: 350px;
+   }
+}
+
